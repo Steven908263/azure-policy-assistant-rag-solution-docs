@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "policy_id": "FIN-001",
+  "document_path": "finance/finance_policy_FIN-001.docx",
+  "document_type": "synthetic-test-policy",
+  "policy_owner": "Finance Department",
+  "approval_authority": "Project owner / demo policy approver",
+  "approval_date": "2026-11-22",
+  "approval_evidence": "Project conversation: explicit approval of Internal-Finance scope and Finance-only authorization",
+  "approved_metadata": {
+    "policy_scope": "Internal-Finance",
+    "policy_category": "Finance",
+    "policy_name": "Finance Policy",
+    "effective_date": "2026-10-01T00:00:00Z",
+    "allowed_groups": ["2d56a89a-0d21-4fb3-a3fe-2cf53df291ea"]
+  },
+  "document_effective_date_note": "2026-10-01 is synthetic and was selected as the target; Blob metadata had 2026-04-21T00:00:00Z. Reconcile only in the authorized metadata update.",
+  "authorization_behavior": "Only an authenticated user with the Policy-Finance group is authorized; all other memberships alone are insufficient.",
+  "deployment": {
+    "contract_approved": true,
+    "live_blob_mutation_authorized": false,
+    "search_publication_authorized": false,
+    "fin001_migration_status": "NO-GO",
+    "reason": "Existing baseline/ETag evidence, dry-run diff, conditional mutation and rollback, Search health, and integration gates not yet cleared."
+  }
+}
